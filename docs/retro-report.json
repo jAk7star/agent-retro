@@ -1,0 +1,880 @@
+{
+  "meta": {
+    "generatedAt": "2026-12-04T19:38:46.076Z",
+    "version": "1.0.0",
+    "mode": "demo",
+    "redacted": true,
+    "dateRange": {
+      "from": "2026-11-05",
+      "to": "2026-12-03",
+      "daysCovered": 29
+    },
+    "totalSessions": 42,
+    "totalTurns": 1004,
+    "agentsDetected": [
+      "antigravity",
+      "codex",
+      "claude-code",
+      "gemini-cli"
+    ]
+  },
+  "tokens": {
+    "totalInputTokens": 6164876,
+    "totalCacheReadTokens": 27548018,
+    "totalOutputTokens": 806328,
+    "totalTokens": 34519222,
+    "cacheHitRatio": 0.8171,
+    "estimatedCostUsd": 19.8996,
+    "estimatedCacheSavingsUsd": 32.1405,
+    "avgTokensPerSession": 821886,
+    "avgTokensPerPrompt": 112808,
+    "estimatedTurnsCount": 0,
+    "exactTurnsCount": 698,
+    "byModel": [
+      {
+        "model": "gemini-3-pro",
+        "turns": 316,
+        "inputTokens": 3594374,
+        "cacheReadTokens": 16667857,
+        "outputTokens": 361075,
+        "totalTokens": 20623306,
+        "cacheHitRatio": 0.8226,
+        "estimatedCostUsd": 10.1872
+      },
+      {
+        "model": "gemini-3-flash",
+        "turns": 135,
+        "inputTokens": 1188896,
+        "cacheReadTokens": 5467789,
+        "outputTokens": 153022,
+        "totalTokens": 6809707,
+        "cacheHitRatio": 0.8214,
+        "estimatedCostUsd": 0.9033
+      },
+      {
+        "model": "gemini-4-neon-medium",
+        "turns": 68,
+        "inputTokens": 407222,
+        "cacheReadTokens": 1709314,
+        "outputTokens": 82059,
+        "totalTokens": 2198595,
+        "cacheHitRatio": 0.8076,
+        "estimatedCostUsd": 1.5433
+      },
+      {
+        "model": "gpt-5-codex",
+        "turns": 71,
+        "inputTokens": 361269,
+        "cacheReadTokens": 1485977,
+        "outputTokens": 82055,
+        "totalTokens": 1929301,
+        "cacheHitRatio": 0.8044,
+        "estimatedCostUsd": 2.0952
+      },
+      {
+        "model": "claude-4-sonnet",
+        "turns": 43,
+        "inputTokens": 287106,
+        "cacheReadTokens": 1099176,
+        "outputTokens": 50040,
+        "totalTokens": 1436322,
+        "cacheHitRatio": 0.7929,
+        "estimatedCostUsd": 1.9417
+      },
+      {
+        "model": "o3",
+        "turns": 32,
+        "inputTokens": 180602,
+        "cacheReadTokens": 700157,
+        "outputTokens": 37514,
+        "totalTokens": 918273,
+        "cacheHitRatio": 0.7949,
+        "estimatedCostUsd": 1.0017
+      },
+      {
+        "model": "gemini-2.5-flash",
+        "turns": 20,
+        "inputTokens": 95384,
+        "cacheReadTokens": 267293,
+        "outputTokens": 25208,
+        "totalTokens": 387885,
+        "cacheHitRatio": 0.737,
+        "estimatedCostUsd": 0.0997
+      },
+      {
+        "model": "claude-4-opus",
+        "turns": 13,
+        "inputTokens": 50023,
+        "cacheReadTokens": 150455,
+        "outputTokens": 15355,
+        "totalTokens": 215833,
+        "cacheHitRatio": 0.7505,
+        "estimatedCostUsd": 2.1277
+      }
+    ],
+    "byAgent": {
+      "antigravity": {
+        "sessions": 25,
+        "totalTokens": 29631608,
+        "estimatedCostUsd": 12.6337
+      },
+      "codex": {
+        "sessions": 9,
+        "totalTokens": 2847574,
+        "estimatedCostUsd": 3.0969
+      },
+      "claude-code": {
+        "sessions": 5,
+        "totalTokens": 1652155,
+        "estimatedCostUsd": 4.0693
+      },
+      "gemini-cli": {
+        "sessions": 3,
+        "totalTokens": 387885,
+        "estimatedCostUsd": 0.0997
+      }
+    },
+    "topExpensiveSessions": [
+      {
+        "id": "demo-session-037",
+        "agent": "antigravity",
+        "startedAt": "2026-11-29T15:28:09.005Z",
+        "userPrompts": 19,
+        "assistantSteps": 57,
+        "totalTokens": 5076968,
+        "inputTokens": 911526,
+        "cacheReadTokens": 4096619,
+        "outputTokens": 68823,
+        "estimatedCostUsd": 2.3397,
+        "cacheHitRatio": 0.818,
+        "primaryIntent": "ui-design",
+        "firstPromptPreview": "Melhora o layout da landing page em mobile usando Tailwind e deixa o hero card com contraste alto e…"
+      },
+      {
+        "id": "demo-session-028",
+        "agent": "antigravity",
+        "startedAt": "2026-11-23T21:39:08.222Z",
+        "userPrompts": 21,
+        "assistantSteps": 55,
+        "totalTokens": 4919607,
+        "inputTokens": 845672,
+        "cacheReadTokens": 4011540,
+        "outputTokens": 62395,
+        "estimatedCostUsd": 2.1825,
+        "cacheHitRatio": 0.8259,
+        "primaryIntent": "exploration-docs",
+        "firstPromptPreview": "Explica como funciona o cache_read_tokens nos modelos Gemini e Claude e como reduzir o custo por se…"
+      },
+      {
+        "id": "demo-session-010",
+        "agent": "antigravity",
+        "startedAt": "2026-11-11T18:31:53.862Z",
+        "userPrompts": 17,
+        "assistantSteps": 56,
+        "totalTokens": 4645325,
+        "inputTokens": 826944,
+        "cacheReadTokens": 3752817,
+        "outputTokens": 65564,
+        "estimatedCostUsd": 2.1584,
+        "cacheHitRatio": 0.8194,
+        "primaryIntent": "debugging",
+        "firstPromptPreview": "Corrige o erro de CORS no endpoint `/api/v1/webhooks` e adiciona um teste unitário no Vitest garant…"
+      },
+      {
+        "id": "demo-session-001",
+        "agent": "antigravity",
+        "startedAt": "2026-11-05T15:28:49.492Z",
+        "userPrompts": 16,
+        "assistantSteps": 41,
+        "totalTokens": 2832576,
+        "inputTokens": 405837,
+        "cacheReadTokens": 2378504,
+        "outputTokens": 48235,
+        "estimatedCostUsd": 1.287,
+        "cacheHitRatio": 0.8542,
+        "primaryIntent": "debugging",
+        "firstPromptPreview": "Não era isso, ainda está dando erro 500 na migration do Postgres. Verifica o schema e tenta de novo."
+      },
+      {
+        "id": "demo-session-017",
+        "agent": "claude-code",
+        "startedAt": "2026-11-16T15:28:19.429Z",
+        "userPrompts": 3,
+        "assistantSteps": 7,
+        "totalTokens": 125531,
+        "inputTokens": 28973,
+        "cacheReadTokens": 87418,
+        "outputTokens": 9140,
+        "estimatedCostUsd": 1.2512,
+        "cacheHitRatio": 0.7511,
+        "primaryIntent": "exploration-docs",
+        "firstPromptPreview": "Explica como funciona o cache_read_tokens nos modelos Gemini e Claude e como reduzir o custo por se…"
+      },
+      {
+        "id": "demo-session-014",
+        "agent": "claude-code",
+        "startedAt": "2026-11-13T16:42:34.478Z",
+        "userPrompts": 3,
+        "assistantSteps": 6,
+        "totalTokens": 90302,
+        "inputTokens": 21050,
+        "cacheReadTokens": 63037,
+        "outputTokens": 6215,
+        "estimatedCostUsd": 0.8764,
+        "cacheHitRatio": 0.7497,
+        "primaryIntent": "ui-design",
+        "firstPromptPreview": "faz ficar mais bonito esse botão"
+      },
+      {
+        "id": "demo-session-022",
+        "agent": "claude-code",
+        "startedAt": "2026-11-19T21:25:02.653Z",
+        "userPrompts": 8,
+        "assistantSteps": 15,
+        "totalTokens": 545592,
+        "inputTokens": 114264,
+        "cacheReadTokens": 412200,
+        "outputTokens": 19128,
+        "estimatedCostUsd": 0.7534,
+        "cacheHitRatio": 0.783,
+        "primaryIntent": "debugging",
+        "firstPromptPreview": "Corrige o erro de CORS no endpoint `/api/v1/webhooks` e adiciona um teste unitário no Vitest garant…"
+      },
+      {
+        "id": "demo-session-018",
+        "agent": "claude-code",
+        "startedAt": "2026-11-16T20:24:07.995Z",
+        "userPrompts": 8,
+        "assistantSteps": 16,
+        "totalTokens": 560676,
+        "inputTokens": 109547,
+        "cacheReadTokens": 433548,
+        "outputTokens": 17581,
+        "estimatedCostUsd": 0.7224,
+        "cacheHitRatio": 0.7983,
+        "primaryIntent": "ui-design",
+        "firstPromptPreview": "Melhora o layout da landing page em mobile usando Tailwind e deixa o hero card com contraste alto e…"
+      },
+      {
+        "id": "demo-session-041",
+        "agent": "codex",
+        "startedAt": "2026-12-02T18:39:26.982Z",
+        "userPrompts": 8,
+        "assistantSteps": 17,
+        "totalTokens": 588703,
+        "inputTokens": 119786,
+        "cacheReadTokens": 447310,
+        "outputTokens": 21607,
+        "estimatedCostUsd": 0.6274,
+        "cacheHitRatio": 0.7888,
+        "primaryIntent": "ui-design",
+        "firstPromptPreview": "Melhora o layout da landing page em mobile usando Tailwind e deixa o hero card com contraste alto e…"
+      },
+      {
+        "id": "demo-session-027",
+        "agent": "codex",
+        "startedAt": "2026-11-22T16:18:42.495Z",
+        "userPrompts": 8,
+        "assistantSteps": 17,
+        "totalTokens": 593153,
+        "inputTokens": 102874,
+        "cacheReadTokens": 469860,
+        "outputTokens": 20419,
+        "estimatedCostUsd": 0.5788,
+        "cacheHitRatio": 0.8204,
+        "primaryIntent": "debugging",
+        "firstPromptPreview": "arruma isso aí que ainda está quebrado"
+      }
+    ],
+    "dailyActivity": [
+      {
+        "date": "2026-11-05",
+        "sessions": 2,
+        "prompts": 21,
+        "totalTokens": 3138107,
+        "estimatedCostUsd": 1.5294
+      },
+      {
+        "date": "2026-11-06",
+        "sessions": 1,
+        "prompts": 3,
+        "totalTokens": 69278,
+        "estimatedCostUsd": 0.0845
+      },
+      {
+        "date": "2026-11-07",
+        "sessions": 2,
+        "prompts": 14,
+        "totalTokens": 1136761,
+        "estimatedCostUsd": 0.7864
+      },
+      {
+        "date": "2026-11-08",
+        "sessions": 1,
+        "prompts": 6,
+        "totalTokens": 253432,
+        "estimatedCostUsd": 0.181
+      },
+      {
+        "date": "2026-11-09",
+        "sessions": 2,
+        "prompts": 8,
+        "totalTokens": 301299,
+        "estimatedCostUsd": 0.2827
+      },
+      {
+        "date": "2026-11-10",
+        "sessions": 1,
+        "prompts": 7,
+        "totalTokens": 437709,
+        "estimatedCostUsd": 0.4403
+      },
+      {
+        "date": "2026-11-11",
+        "sessions": 2,
+        "prompts": 24,
+        "totalTokens": 4975379,
+        "estimatedCostUsd": 2.6243
+      },
+      {
+        "date": "2026-11-12",
+        "sessions": 1,
+        "prompts": 4,
+        "totalTokens": 251267,
+        "estimatedCostUsd": 0.3054
+      },
+      {
+        "date": "2026-11-13",
+        "sessions": 2,
+        "prompts": 7,
+        "totalTokens": 257178,
+        "estimatedCostUsd": 0.9166
+      },
+      {
+        "date": "2026-11-14",
+        "sessions": 1,
+        "prompts": 8,
+        "totalTokens": 278316,
+        "estimatedCostUsd": 0.2688
+      },
+      {
+        "date": "2026-11-15",
+        "sessions": 1,
+        "prompts": 8,
+        "totalTokens": 501575,
+        "estimatedCostUsd": 0.3612
+      },
+      {
+        "date": "2026-11-16",
+        "sessions": 2,
+        "prompts": 11,
+        "totalTokens": 686207,
+        "estimatedCostUsd": 1.9736
+      },
+      {
+        "date": "2026-11-17",
+        "sessions": 1,
+        "prompts": 20,
+        "totalTokens": 4404104,
+        "estimatedCostUsd": 0.4752
+      },
+      {
+        "date": "2026-11-18",
+        "sessions": 2,
+        "prompts": 11,
+        "totalTokens": 596210,
+        "estimatedCostUsd": 0.4758
+      },
+      {
+        "date": "2026-11-19",
+        "sessions": 1,
+        "prompts": 8,
+        "totalTokens": 545592,
+        "estimatedCostUsd": 0.7534
+      },
+      {
+        "date": "2026-11-20",
+        "sessions": 2,
+        "prompts": 10,
+        "totalTokens": 714261,
+        "estimatedCostUsd": 0.1266
+      },
+      {
+        "date": "2026-11-21",
+        "sessions": 1,
+        "prompts": 7,
+        "totalTokens": 459324,
+        "estimatedCostUsd": 0.3131
+      },
+      {
+        "date": "2026-11-22",
+        "sessions": 2,
+        "prompts": 12,
+        "totalTokens": 721145,
+        "estimatedCostUsd": 0.6838
+      },
+      {
+        "date": "2026-11-23",
+        "sessions": 1,
+        "prompts": 21,
+        "totalTokens": 4919607,
+        "estimatedCostUsd": 2.1825
+      },
+      {
+        "date": "2026-11-24",
+        "sessions": 1,
+        "prompts": 7,
+        "totalTokens": 580895,
+        "estimatedCostUsd": 0.3871
+      },
+      {
+        "date": "2026-11-25",
+        "sessions": 2,
+        "prompts": 10,
+        "totalTokens": 429744,
+        "estimatedCostUsd": 0.0881
+      },
+      {
+        "date": "2026-11-26",
+        "sessions": 1,
+        "prompts": 7,
+        "totalTokens": 504427,
+        "estimatedCostUsd": 0.3216
+      },
+      {
+        "date": "2026-11-27",
+        "sessions": 2,
+        "prompts": 13,
+        "totalTokens": 785773,
+        "estimatedCostUsd": 0.4214
+      },
+      {
+        "date": "2026-11-28",
+        "sessions": 1,
+        "prompts": 8,
+        "totalTokens": 559326,
+        "estimatedCostUsd": 0.0836
+      },
+      {
+        "date": "2026-11-29",
+        "sessions": 2,
+        "prompts": 27,
+        "totalTokens": 5562568,
+        "estimatedCostUsd": 2.4269
+      },
+      {
+        "date": "2026-11-30",
+        "sessions": 1,
+        "prompts": 4,
+        "totalTokens": 273421,
+        "estimatedCostUsd": 0.3202
+      },
+      {
+        "date": "2026-12-01",
+        "sessions": 2,
+        "prompts": 9,
+        "totalTokens": 443802,
+        "estimatedCostUsd": 0.2759
+      },
+      {
+        "date": "2026-12-02",
+        "sessions": 1,
+        "prompts": 8,
+        "totalTokens": 588703,
+        "estimatedCostUsd": 0.6274
+      },
+      {
+        "date": "2026-12-03",
+        "sessions": 1,
+        "prompts": 3,
+        "totalTokens": 143812,
+        "estimatedCostUsd": 0.1827
+      }
+    ]
+  },
+  "vocabulary": {
+    "totalPrompts": 306,
+    "totalWords": 4532,
+    "uniqueWords": 116,
+    "typeTokenRatio": 0.0381,
+    "rootTtr": 2.1,
+    "avgWordsPerPrompt": 14.8,
+    "medianWordsPerPrompt": 16,
+    "shortPromptRatio": 0.1536,
+    "detailedPromptRatio": 0,
+    "languageMix": {
+      "portugueseRatio": 0.4771,
+      "englishRatio": 0.5229,
+      "mixedPromptRatio": 0.2255
+    },
+    "specificityScore": 69,
+    "topTerms": [
+      {
+        "term": "audit",
+        "count": 60,
+        "category": "general"
+      },
+      {
+        "term": "claude",
+        "count": 58,
+        "category": "general"
+      },
+      {
+        "term": "erro",
+        "count": 47,
+        "category": "general"
+      },
+      {
+        "term": "vitest",
+        "count": 46,
+        "category": "general"
+      },
+      {
+        "term": "accessibility",
+        "count": 38,
+        "category": "general"
+      },
+      {
+        "term": "compact",
+        "count": 38,
+        "category": "general"
+      },
+      {
+        "term": "dialog",
+        "count": 38,
+        "category": "general"
+      },
+      {
+        "term": "let",
+        "count": 38,
+        "category": "general"
+      },
+      {
+        "term": "modal",
+        "count": 38,
+        "category": "general"
+      },
+      {
+        "term": "move",
+        "count": 38,
+        "category": "general"
+      },
+      {
+        "term": "progress",
+        "count": 38,
+        "category": "general"
+      },
+      {
+        "term": "summarize",
+        "count": 38,
+        "category": "general"
+      },
+      {
+        "term": "cache_read_tokens",
+        "count": 31,
+        "category": "general"
+      },
+      {
+        "term": "custo",
+        "count": 31,
+        "category": "general"
+      },
+      {
+        "term": "explica",
+        "count": 31,
+        "category": "general"
+      },
+      {
+        "term": "funciona",
+        "count": 31,
+        "category": "general"
+      },
+      {
+        "term": "gemini",
+        "count": 31,
+        "category": "general"
+      },
+      {
+        "term": "modelos",
+        "count": 31,
+        "category": "general"
+      },
+      {
+        "term": "reduzir",
+        "count": 31,
+        "category": "general"
+      },
+      {
+        "term": "sessão",
+        "count": 31,
+        "category": "general"
+      }
+    ],
+    "topTechnicalTerms": [
+      {
+        "term": "vitest",
+        "count": 46,
+        "category": "technical"
+      },
+      {
+        "term": "accessibility",
+        "count": 38,
+        "category": "technical"
+      },
+      {
+        "term": "refactor",
+        "count": 28,
+        "category": "technical"
+      },
+      {
+        "term": "state",
+        "count": 28,
+        "category": "technical"
+      },
+      {
+        "term": "adapter",
+        "count": 27,
+        "category": "technical"
+      },
+      {
+        "term": "tests",
+        "count": 27,
+        "category": "technical"
+      },
+      {
+        "term": "typescript",
+        "count": 27,
+        "category": "technical"
+      },
+      {
+        "term": "unit",
+        "count": 27,
+        "category": "technical"
+      },
+      {
+        "term": "zod",
+        "count": 27,
+        "category": "technical"
+      },
+      {
+        "term": "cors",
+        "count": 24,
+        "category": "technical"
+      },
+      {
+        "term": "endpoint",
+        "count": 24,
+        "category": "technical"
+      },
+      {
+        "term": "payload",
+        "count": 24,
+        "category": "technical"
+      },
+      {
+        "term": "migration",
+        "count": 23,
+        "category": "technical"
+      },
+      {
+        "term": "postgres",
+        "count": 23,
+        "category": "technical"
+      },
+      {
+        "term": "schema",
+        "count": 23,
+        "category": "technical"
+      },
+      {
+        "term": "bundle",
+        "count": 22,
+        "category": "technical"
+      },
+      {
+        "term": "cache",
+        "count": 22,
+        "category": "technical"
+      },
+      {
+        "term": "chart",
+        "count": 22,
+        "category": "technical"
+      }
+    ],
+    "topVagueTerms": [
+      {
+        "term": "bonito",
+        "count": 29,
+        "category": "vague"
+      },
+      {
+        "term": "faz",
+        "count": 29,
+        "category": "vague"
+      },
+      {
+        "term": "melhora",
+        "count": 21,
+        "category": "vague"
+      },
+      {
+        "term": "arruma",
+        "count": 18,
+        "category": "vague"
+      }
+    ],
+    "vaguePromptRate": 0.1536,
+    "slashCommandsUsed": [
+      {
+        "term": "/compact",
+        "count": 38,
+        "category": "action"
+      },
+      {
+        "term": "/plan",
+        "count": 27,
+        "category": "action"
+      }
+    ]
+  },
+  "requests": {
+    "intentDistribution": [
+      {
+        "category": "ui-design",
+        "label": "UI, Styling & Motion",
+        "count": 88,
+        "share": 0.2876,
+        "avgPromptWords": 13.9
+      },
+      {
+        "category": "debugging",
+        "label": "Debugging & Bugfixes",
+        "count": 65,
+        "share": 0.2124,
+        "avgPromptWords": 16.4
+      },
+      {
+        "category": "refactor-architecture",
+        "label": "Refactor & Architecture",
+        "count": 51,
+        "share": 0.1667,
+        "avgPromptWords": 15.5
+      },
+      {
+        "category": "exploration-docs",
+        "label": "Research, Docs & Q&A",
+        "count": 31,
+        "share": 0.1013,
+        "avgPromptWords": 17
+      },
+      {
+        "category": "testing-qa",
+        "label": "Testing & QA",
+        "count": 27,
+        "share": 0.0882,
+        "avgPromptWords": 21
+      },
+      {
+        "category": "devops-deploy",
+        "label": "DevOps, Git & Deploy",
+        "count": 22,
+        "share": 0.0719,
+        "avgPromptWords": 19
+      },
+      {
+        "category": "feature-build",
+        "label": "Feature & Implementation",
+        "count": 22,
+        "share": 0.0719,
+        "avgPromptWords": 18
+      }
+    ],
+    "reworkPromptCount": 22,
+    "reworkRate": 0.0719,
+    "avgPromptsPerSession": 7.3,
+    "longSessionCount": 5,
+    "topToolsUsed": [
+      {
+        "term": "read_file",
+        "count": 450,
+        "category": "action"
+      },
+      {
+        "term": "edit_file",
+        "count": 290,
+        "category": "action"
+      },
+      {
+        "term": "run_command",
+        "count": 148,
+        "category": "action"
+      },
+      {
+        "term": "write_file",
+        "count": 145,
+        "category": "action"
+      },
+      {
+        "term": "search_web",
+        "count": 80,
+        "category": "action"
+      },
+      {
+        "term": "invoke_subagent",
+        "count": 14,
+        "category": "action"
+      }
+    ],
+    "promptLengthBuckets": {
+      "micro": 47,
+      "short": 259,
+      "medium": 0,
+      "detailed": 0
+    }
+  },
+  "coaching": [
+    {
+      "id": "prompt-precision",
+      "area": "vocabulary",
+      "severity": "medium",
+      "title": "High Share of Micro or Ambiguous Prompts",
+      "evidence": "15.4% of prompts have ≤8 words and 15.4% rely on vague phrasing (e.g., \"bonito\", \"faz\", \"melhora\", \"arruma\").",
+      "recommendation": "Include 3 anchors upfront: (1) target file or component, (2) expected behavior/acceptance criterion, and (3) verification command. This prevents multi-turn back-and-forth.",
+      "potentialImpact": "Fewer clarification rounds and lower token burn per task."
+    },
+    {
+      "id": "bilingual-flow",
+      "area": "vocabulary",
+      "severity": "medium",
+      "title": "Bilingual PT-BR / EN Technical Code-Switching",
+      "evidence": "47.7% PT-BR vs 52.3% EN (22.6% mixed prompts).",
+      "recommendation": "Writing architecture specs, commit messages, and complex prompts in English can slightly improve token density (~10-15% fewer subword tokens) and serves as daily practice for global engineering roles.",
+      "potentialImpact": "Slightly tighter tokenization + sharper English technical fluency."
+    },
+    {
+      "id": "cache-strong",
+      "area": "tokens",
+      "severity": "positive",
+      "title": "Strong Prompt Cache Efficiency",
+      "evidence": "Cache hit ratio is 81.7%, saving an estimated $32.14 across 42 sessions.",
+      "recommendation": "Keep grouping related edits in focused sessions so the prefix cache stays warm, while starting fresh sessions when switching repositories or unrelated features.",
+      "potentialImpact": "Sustains 60-85% lower effective input cost."
+    },
+    {
+      "id": "rework-low",
+      "area": "requests",
+      "severity": "positive",
+      "title": "Low Correction & Rework Rate",
+      "evidence": "Only 7.2% of prompts required explicit course-corrections.",
+      "recommendation": "Your upfront scoping is landing on target. Keep pairing clear acceptance criteria with automated verification.",
+      "potentialImpact": "High engineering throughput per token spent."
+    }
+  ],
+  "overallScore": {
+    "composite": 73,
+    "tokenEfficiency": 78,
+    "promptClarity": 69,
+    "workflowDiscipline": 73
+  }
+}

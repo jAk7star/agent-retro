@@ -1,0 +1,9 @@
+node_modules/
+dist/
+reports/
+.retro-cache/
+*.local.html
+*.local.json
+*.local.md
+.DS_Store
+Thumbs.db

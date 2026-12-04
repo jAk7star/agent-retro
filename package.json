@@ -1,0 +1,47 @@
+{
+  "name": "agent-retro",
+  "version": "1.0.0",
+  "description": "Local-first AI coding agent retrospective engine — analyzes token economics, prompt vocabulary, request taxonomy, and constructive engineering coaching across Antigravity, Codex, Gemini CLI, and Claude Code.",
+  "type": "module",
+  "bin": {
+    "agent-retro": "./dist/cli.js"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist",
+    "skill",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "dev": "tsx src/cli.ts",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit",
+    "demo": "tsx src/cli.ts --demo --out ./demo-output"
+  },
+  "keywords": [
+    "ai-agents",
+    "retrospective",
+    "token-analytics",
+    "prompt-engineering",
+    "antigravity",
+    "claude-code",
+    "codex",
+    "gemini-cli",
+    "devtools",
+    "local-first"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  }
+}
